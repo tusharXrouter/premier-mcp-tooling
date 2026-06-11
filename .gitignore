@@ -1,0 +1,21 @@
+# Source media & graphic assets — bring your own; don't commit large binaries
+/source/*
+!/source/.gitkeep
+
+# Rendered / exported videos
+/rendered/*
+!/rendered/.gitkeep
+
+# Scratch frame exports & analysis output
+/frames/
+*.png.png
+
+# Python
+__pycache__/
+*.pyc
+
+# OS
+.DS_Store
+
+# Machine-local Claude Code settings
+.claude/settings.local.json
